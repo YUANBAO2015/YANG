@@ -1,0 +1,11 @@
+# 临时调试文件
+temp_*
+api_response.json
+validate.js
+find_api.js
+try_api.js
+api_body.json
+
+# 系统文件
+Thumbs.db
+.DS_Store

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>羊了个羊</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 邱乙恩专属背景：丘 · 木 · 恩 -->
+  <div class="bg-scene" aria-hidden="true">
+    <div class="bg-sky"></div>
+    <div class="bg-sun"></div>
+    <div class="bg-cloud bg-cloud-1"></div>
+    <div class="bg-cloud bg-cloud-2"></div>
+    <div class="bg-cloud bg-cloud-3"></div>
+    <!-- 五彩气球 -->
+    <div class="bg-balloon bg-balloon-1">
+      <div class="balloon-body"></div>
+      <div class="balloon-knot"></div>
+      <div class="balloon-string"></div>
+    </div>
+    <div class="bg-balloon bg-balloon-2">
+      <div class="balloon-body"></div>
+      <div class="balloon-knot"></div>
+      <div class="balloon-string"></div>
+    </div>
+    <div class="bg-balloon bg-balloon-3">
+      <div class="balloon-body"></div>
+      <div class="balloon-knot"></div>
+      <div class="balloon-string"></div>
+    </div>
+    <div class="bg-balloon bg-balloon-4">
+      <div class="balloon-body"></div>
+      <div class="balloon-knot"></div>
+      <div class="balloon-string"></div>
+    </div>
+    <div class="bg-balloon bg-balloon-5">
+      <div class="balloon-body"></div>
+      <div class="balloon-knot"></div>
+      <div class="balloon-string"></div>
+    </div>
+    <div class="bg-balloon bg-balloon-6">
+      <div class="balloon-body"></div>
+      <div class="balloon-knot"></div>
+      <div class="balloon-string"></div>
+    </div>
+    <div class="bg-hill bg-hill-far"></div>
+    <div class="bg-hill bg-hill-mid"></div>
+    <div class="bg-hill bg-hill-near"></div>
+    <div class="bg-grass"></div>
+    <div class="bg-name">邱乙恩</div>
+    <div class="bg-sheep bg-sheep-1">🐑</div>
+    <div class="bg-sheep bg-sheep-2">🐑</div>
+    <div class="bg-sheep bg-sheep-3">🐑</div>
+    <div class="bg-leaf bg-leaf-1">🍃</div>
+    <div class="bg-leaf bg-leaf-2">🍃</div>
+    <div class="bg-leaf bg-leaf-3">🍃</div>
+  </div>
+
+  <div id="app">
+    <button id="btn-music" class="btn-music" title="背景音乐">🎵</button>
+    <!-- 开始界面 -->
+    <div id="start-screen" class="screen active">
+      <h1 class="title">🐑 羊了个羊</h1>
+      <p class="subtitle">邱乙恩的专属牧场 · 点击相同图案，三个消除！</p>
+      <div id="level-list" class="level-list"></div>
+    </div>
+
+    <!-- 游戏界面 -->
+    <div id="game-screen" class="screen">
+      <header class="game-header">
+        <button id="btn-back" class="btn-icon" title="返回">←</button>
+        <span id="level-name" class="level-name">关卡 1</span>
+        <button id="btn-restart" class="btn-icon" title="重新开始">↻</button>
+      </header>
+
+      <div id="board" class="board"></div>
+
+      <div class="slot-area">
+        <div id="slot-bar" class="slot-bar"></div>
+        <p id="slot-hint" class="slot-hint"></p>
+      </div>
+
+      <div class="props-bar">
+        <button id="btn-undo" class="btn-prop" disabled>
+          <span>↩</span><small>撤回</small>
+        </button>
+        <button id="btn-remove" class="btn-prop" disabled>
+          <span>📤</span><small>移出</small>
+        </button>
+        <button id="btn-shuffle" class="btn-prop" disabled>
+          <span>🔀</span><small>洗牌</small>
+        </button>
+      </div>
+    </div>
+
+    <!-- 结算弹窗 -->
+    <div id="modal" class="modal hidden">
+      <div class="modal-content">
+        <h2 id="modal-title"></h2>
+        <p id="modal-msg"></p>
+        <div class="modal-actions">
+          <button id="btn-modal-restart" class="btn-primary">再来一次</button>
+          <button id="btn-modal-back" class="btn-secondary">返回选关</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/constants.js"></script>
+  <script src="js/levelData.js"></script>
+  <script src="js/gameEngine.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
